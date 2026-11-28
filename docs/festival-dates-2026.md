@@ -34,3 +34,11 @@ Select **2026 and Amsterdam** when opening a panchang source. The month-calendar
 ## Review limits
 
 Mechanical validation cannot certify religious interpretation. Regional specialists should review the retellings and generated iconography before merge. The artwork is original AI-generated interpretation, not documentary evidence. Public temple schedules may change; confirm before attending.
+
+
+## December 2026 guide dates (checked 28 November 2026)
+
+The guide and calendar use the New Delhi panchang dates as a clearly labelled reference. Festival observance may differ by location, sunrise, regional calendar and sampradāya; readers should consult their local panchang or community.
+
+- **Subrahmanya Sashti — Tuesday, 15 December 2026 (New Delhi reference).** Drik Panchang lists Subrahmanya Sashti on this date. It is distinct from the annual Tamil Kanda Sashti observance and its Surapadman narrative, as explained in the guide. [Drik Panchang 2026 Subrahmanya Sashti](https://www.drikpanchang.com/festivals/subrahmanya-sashti/subrahmanya-sashti-date-time.html?year=2026) · [15 December New Delhi panchang](https://www.drikpanchang.com/panchang/day-panchang.html?date=15%2F12%2F2026&lang=en)
+- **Gita Jayanti and Mokshada Ekadashi — Sunday, 20 December 2026 (New Delhi reference).** Drik Panchang lists both observances on this date in New Delhi. The guide explains their distinct traditions and relationship. [Drik Panchang 2026 Gita Jayanti](https://www.drikpanchang.com/festivals/gita-jayanti/gita-jayanti-date-time.html?lang=en&year=2026) · [20 December New Delhi panchang](https://www.drikpanchang.com/panchang/day-panchang.html?date=20%2F12%2F2026)
