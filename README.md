@@ -27,6 +27,7 @@ The following English and Hindi pages are included in this repository:
 | Ganesh Chaturthi | [ganesh-chaturthi.html](ganesh-chaturthi.html) | [ganesh-chaturthi-hi.html](ganesh-chaturthi-hi.html) |
 | Gayatri Mantra | [gayatri-mantra.html](gayatri-mantra.html) | [gayatri-mantra-hi.html](gayatri-mantra-hi.html) |
 | Bhagavad Gita | [gita.html](gita.html) | [gita-hi.html](gita-hi.html) |
+| Utpanna Ekadashi 2026 | [utpanna-ekadashi.html](utpanna-ekadashi.html) | [utpanna-ekadashi-hi.html](utpanna-ekadashi-hi.html) |
 | Gita Jayanti & Mokshada Ekadashi 2026 | [gita-jayanti.html](gita-jayanti.html) | [gita-jayanti-hi.html](gita-jayanti-hi.html) |
 | Subrahmanya Sashti 2026 | [subrahmanya-sashti.html](subrahmanya-sashti.html) | [subrahmanya-sashti-hi.html](subrahmanya-sashti-hi.html) |
 | Guru Purnima | [guru-purnima.html](guru-purnima.html) | [guru-purnima-hi.html](guru-purnima-hi.html) |

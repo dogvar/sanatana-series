@@ -426,6 +426,90 @@
       "sha256": "629b07876d2cbb34680529a7fce4587b657477d14f300b652e574006e49ab97a",
       "source": "Original illustration generated for the approved Sanatana Series guide; no external or ZIP image used",
       "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-battle.jpg",
+      "subject": "utpanna-battle",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "Vishnu and Mura meet in a respectful, non-graphic battle in a Himalayan landscape, with recognizable Vishnu attributes.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "e84a142bf5e2ee0a246f3fed15c5f7e142fbe7ccea9e4d37bfba56f055ebceb7",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-cave.jpg",
+      "subject": "utpanna-cave",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "Vishnu rests in a quiet Badarikashrama cave while Mura approaches only in the distance.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "6c821cedafd8c82278dbe38ff5240357a4356a3df70a6d7539da6f0e74d2a744",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-ekadashi-hero.jpg",
+      "subject": "utpanna-ekadashi-hero",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "A devotional, cinematic Himalayan cave scene: Vishnu resting while Ekadashi’s radiance appears and Mura approaches, respectful and non-graphic.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0f11961aab3cdcbd9d4fe3a9331cd6e77b5796fa14e5b5a91c537ff9bdc51777",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-family.jpg",
+      "subject": "utpanna-family",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "A multigenerational Indian family listens to the Utpanna Ekadashi sacred story at home; contemporary interpretive art, not a fasting prescription.",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "1ea27344b9352c5231014d07335c97f4255a84202bd44d0bb1436f5d38e9b3dc",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-home-observance.jpg",
+      "subject": "utpanna-home-observance",
+      "created": "2026-11-29",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "A devotee offers a flower before a conventional Vishnu shrine beside a diya and tulsi plant at pre-dawn, matching warm Indian editorial illustration, no embedded text, interpretive not universal practice.",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f26bc7d72a2a3aeca16b1fce991bc4da56b329ffaf08020c48be76aa32ae93e0",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-mura-encounter.jpg",
+      "subject": "utpanna-mura-encounter",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "Vishnu stands with shankha, chakra, gada and padma facing Mura at a respectful distance in the Himalayas.",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "4e94221cc35837d213f93c351ef3b934e3a152ad6d290421498f76c4854d281c",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
+    },
+    {
+      "path": "images/utpanna-origin-and-boon.jpg",
+      "subject": "utpanna-origin-and-boon",
+      "created": "2026-11-28",
+      "method": "OpenAI built-in ImageGen; optimized JPEG derivative for web",
+      "prompt": "Ekadashi respectfully receives a boon from Vishnu in a Himalayan cave, natural hands and dignified devotional portrayal.",
+      "width": 1448,
+      "height": 1086,
+      "sha256": "51b952f8f0fd30ce6147a6bfcb8809434b030beb68f504616ebac4d20ded229d",
+      "source": "Original illustration created for the Utpanna Ekadashi guide; no external or ZIP image used",
+      "review": "Included in the owner-approved guide; interpretive sacred or cultural artwork, not a documentary reconstruction."
     }
   ]
 }
