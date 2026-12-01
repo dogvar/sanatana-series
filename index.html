@@ -294,22 +294,28 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
   <div class="wrap hero-inner"><div class="hero-copy">
     <div class="eyebrow-rule"><span>Free · English &amp; हिंदी</span><i></i></div>
     <h1>Every festival has a reason. <em>Here is why.</em></h1>
-    <p class="hero-lede">Guides to the stories, dates and rituals of the Hindu year — written plainly, for families far from home and anyone who ever wondered what today means.</p>
+    <p class="hero-lede">The stories, dates and rituals behind the festivals of India, told simply for families everywhere and for anyone who has ever wondered why we celebrate.</p>
     <div class="hero-actions">
       <a class="hero-cta" href="#guides">Explore the guides <span aria-hidden="true">→</span></a>
-      <a class="chronicles-jump" href="#bharat-chronicles">Bharat Chronicles <span aria-hidden="true">↓</span></a>
     </div>
     <aside class="latest-guide" aria-labelledby="home-feature-title">
-      <a class="latest-guide-art" href="guru-nanak-gurpurab.html" aria-label="Read the latest Guru Nanak Dev Ji guide"><img id="home-feature-image" src="images/guru-nanak-gurpurab/homepage-cover.webp" alt="Guru Nanak Dev Ji and Bhai Mardana in an illustrated Punjab landscape" width="1672" height="941" decoding="async"></a>
-      <div><p id="home-feature-label" class="latest-guide-label">Latest guide</p>
-        <h2 id="home-feature-title">Guru Nanak Dev Ji &amp; Gurpurab</h2>
-        <p id="home-feature-date" class="latest-guide-date">Parkash Gurpurab · 24 November 2026</p>
-        <div class="latest-guide-links"><a id="home-feature-en" href="guru-nanak-gurpurab.html" hreflang="en">Read in English →</a><a id="home-feature-hi" href="guru-nanak-gurpurab-hi.html" lang="hi" hreflang="hi">हिन्दी में पढ़ें →</a></div>
+      <a class="latest-guide-art" href="kalabhairav-jayanti.html" aria-label="Read the Kalabhairav Jayanti guide"><img id="home-feature-image" src="images/kalabhairav-jayanti-portrait.webp" alt="Lord Kalabhairava as a four-armed temple image, with a black dog beside him" width="960" height="1440" decoding="async"></a>
+      <div><p id="home-feature-label" class="latest-guide-label">Featured guide</p>
+        <h2 id="home-feature-title">Kalabhairav Jayanti</h2>
+        <p id="home-feature-date" class="latest-guide-date">1 Dec 2026 · New Delhi reference</p>
+        <div class="latest-guide-links"><a id="home-feature-en" href="kalabhairav-jayanti.html" hreflang="en">Read in English →</a><a id="home-feature-hi" href="kalabhairav-jayanti-hi.html" lang="hi" hreflang="hi">हिन्दी में पढ़ें →</a></div>
       </div>
     </aside>
     </div>
   </div>
 </section>
+
+<div class="wrap" id="guides">
+  <div class="sec" style="padding-top:52px">
+    <div class="filters" id="filters"></div>
+  </div>
+  <div id="sections"></div>
+</div>
 
 <section class="wrap sec" id="bharat-chronicles" aria-labelledby="chronicles-title">
   <div class="sec-head">
@@ -349,13 +355,6 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
     </article>
   </div>
 </section>
-
-<div class="wrap" id="guides">
-  <div class="sec" style="padding-top:52px">
-    <div class="filters" id="filters"></div>
-  </div>
-  <div id="sections"></div>
-</div>
 
 <section class="band">
   <div class="wrap">
@@ -496,6 +495,9 @@ var G=[
  {c:'festivals',h:'kalabhairav-jayanti.html',hi:'kalabhairav-jayanti-hi.html',s:'2026-12-01',
   k:'Kashi Khanda · New Delhi reference',t:'Kalabhairav Jayanti',dv:'कालभैरव जयंती',motif:'lotus',hue:228,
   img:'images/kalabhairav-jayanti-origin.webp',
+  cover:'images/kalabhairav-jayanti-portrait.webp',coverWidth:960,coverHeight:1440,
+  coverAlt:'Lord Kalabhairava as a four-armed temple image, with a black dog beside him',
+  featureDate:'1 Dec 2026 · New Delhi reference',
   d:'Bhairava’s manifestation, Brahma’s skull and his release at Kashi, from the Skanda Purana. New Delhi panchang reference: 1 December 2026; local observances may differ.'},
 
  {c:'festivals',h:'utpanna-ekadashi.html',hi:'utpanna-ekadashi-hi.html',s:'2026-12-04',
@@ -820,14 +822,14 @@ function render(){
 }
 
 // An editor selects the compact latest-guide card independently of festival status.
-var HOME_FEATURE={href:'guru-nanak-gurpurab.html'};
+var HOME_FEATURE={href:'kalabhairav-jayanti.html'};
 function renderHomeFeature(){
   var g=G.find(function(item){return item.h===HOME_FEATURE.href}); if(!g)return;
   var image=document.getElementById('home-feature-image');
   if(image&&g.cover){image.src=g.cover;image.alt=g.coverAlt||g.t;image.width=g.coverWidth;image.height=g.coverHeight;}
   document.getElementById('home-feature-title').textContent=g.featureTitle||g.t;
-  document.getElementById('home-feature-label').textContent='Latest guide';
-  document.getElementById('home-feature-date').textContent=g.k+' · '+span(g);
+  document.getElementById('home-feature-label').textContent='Featured guide';
+  document.getElementById('home-feature-date').textContent=g.featureDate||(g.k+' · '+span(g));
   document.getElementById('home-feature-en').href=g.h;
   document.getElementById('home-feature-hi').href=g.hi;
 }
