@@ -9,6 +9,10 @@
 <meta property="og:description" content="Free guides to Hindu festivals, epics and philosophy — English and Hindi. For the diaspora, for every generation."/>
 <meta property="og:image" content="https://dogvar.github.io/sanatana-series/sanatana-og.png"/>
 <meta property="og:url" content="https://dogvar.github.io/sanatana-series/"/>
+<link rel="preload" as="image" type="image/webp"
+  href="images/sanatana-hero-ghats.webp"
+  imagesrcset="images/optimized/sanatana-hero-ghats-768.webp 768w, images/optimized/sanatana-hero-ghats-1280.webp 1280w, images/sanatana-hero-ghats.webp 1764w"
+  imagesizes="(max-width: 760px) 100vw, 63vw" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=Noto+Serif+Devanagari:wght@400;600;700&family=Yatra+One&display=swap" rel="stylesheet">
@@ -200,9 +204,8 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
 
 /* Editorial hero 2026: photographic, not programmatically drawn */
 .hero{min-height:610px;isolation:isolate;background:#0b0a08;display:flex;align-items:center}
-.hero-scene{position:absolute;z-index:-2;inset:0 0 0 37%;
- background-image:url('images/sanatana-hero-ghats.webp');
- background-position:center center;background-size:cover;background-repeat:no-repeat;
+.hero-scene{position:absolute;z-index:-2;inset:0 0 0 37%;display:block}
+.hero-scene img{display:block;width:100%;height:100%;object-fit:cover;object-position:center center;
  filter:saturate(.96) contrast(1.06)}
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
  background:linear-gradient(90deg,#0b0a08 0%,#0b0a08 23%,rgba(11,10,8,.95) 35%,rgba(11,10,8,.65) 52%,rgba(11,10,8,.08) 80%),
@@ -226,7 +229,7 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
 }
 @media(max-width:760px){
  .hero{min-height:650px;align-items:flex-end}
- .hero-scene{inset:0;background-position:62% center}
+ .hero-scene{inset:0}.hero-scene img{object-position:62% center}
  .hero:after{background:linear-gradient(0deg,#0b0a08 0%,rgba(11,10,8,.98) 15%,rgba(11,10,8,.78) 57%,rgba(11,10,8,.27) 100%)}
  .hero-inner{padding-top:155px;padding-bottom:44px}
  .hero h1{font-size:clamp(39px,9vw,57px)}
@@ -260,7 +263,7 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
 #bharat-chronicles .chronicles-links a{display:inline-flex;align-items:center;min-height:44px}
 
 /* Latest guide stays subordinate to the Sanatana Series hero. */
-.latest-guide{display:grid;grid-template-columns:152px minmax(0,1fr);gap:20px;align-items:center;max-width:610px;padding:18px;border:1px solid rgba(201,162,39,.5);background:rgba(14,11,10,.92)}
+.latest-guide{display:grid;grid-template-columns:152px minmax(0,1fr);gap:20px;align-items:center;max-width:610px;min-height:300px;padding:18px;border:1px solid rgba(201,162,39,.5);background:rgba(14,11,10,.92)}
 .latest-guide-art{display:block}.latest-guide-art img{display:block;width:100%;height:auto;border:1px solid var(--hair)}
 .latest-guide-label{color:var(--gold-2);font:11px/1.5 Marcellus,serif;letter-spacing:.13em;text-transform:uppercase}
 .hero .latest-guide h2{font:400 clamp(21px,2.2vw,28px)/1.2 Fraunces,Georgia,serif;margin:6px 0}
@@ -269,7 +272,7 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
 .latest-guide-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--gold-2);font-size:15px;text-decoration:underline;text-underline-offset:.2em}
 .latest-guide-links a[lang=hi]{font-family:'Noto Serif Devanagari',serif}
 .latest-guide-art:focus-visible{outline-offset:5px}
-@media(max-width:600px){.latest-guide{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:14px}.hero .latest-guide h2{font-size:22px}.latest-guide-date{font-size:12px}.latest-guide-links{gap:0 14px}.latest-guide-links a{font-size:14px}}
+@media(max-width:600px){.latest-guide{grid-template-columns:92px minmax(0,1fr);gap:14px;min-height:184px;padding:14px}.hero .latest-guide h2{font-size:22px}.latest-guide-date{font-size:12px}.latest-guide-links{gap:0 14px}.latest-guide-links a{font-size:14px}}
 @media(max-width:360px){.latest-guide{grid-template-columns:76px minmax(0,1fr);gap:12px}.hero .latest-guide h2{font-size:20px}}
 </style>
 </head>
@@ -290,7 +293,10 @@ footer a{color:var(--sand-2)}footer a:hover{color:var(--gold)}
 </header>
 
 <section class="hero">
-  <div class="hero-scene" aria-hidden="true"></div>
+  <picture class="hero-scene" aria-hidden="true">
+    <source type="image/webp" srcset="images/optimized/sanatana-hero-ghats-768.webp 768w, images/optimized/sanatana-hero-ghats-1280.webp 1280w, images/sanatana-hero-ghats.webp 1764w" sizes="(max-width: 760px) 100vw, 63vw">
+    <img src="images/sanatana-hero-ghats.webp" width="1764" height="916" alt="" decoding="async" fetchpriority="high">
+  </picture>
   <div class="wrap hero-inner"><div class="hero-copy">
     <div class="eyebrow-rule"><span>Free · English &amp; हिंदी</span><i></i></div>
     <h1>Every festival has a reason. <em>Here is why.</em></h1>
@@ -786,7 +792,7 @@ function banner(g){
   if(s0==='now') tag='<span class="plate-tag now">Happening now</span>';
   else if(s0==='soon') tag='<span class="plate-tag">'+word(g)+'</span>';
   return '<article class="banner">'+
-    '<a class="plate" href="'+g.h+'">'+(g.img?'<img src="'+g.img+'" alt="Illustration for '+g.t+'">':plate(g,16/10))+tag+'</a>'+
+    '<a class="plate" href="'+g.h+'">'+(g.img?'<img src="'+g.img+'" alt="Illustration for '+g.t+'" loading="lazy" decoding="async" fetchpriority="low">':plate(g,16/10))+tag+'</a>'+
     '<div class="banner-body"><span class="kicker">'+g.k+'</span>'+
     '<h3><a href="'+g.h+'">'+g.t+'</a></h3><span class="t-dv">'+g.dv+'</span>'+
     (g.ever?'':'<span class="t-date">'+span(g)+'</span>')+

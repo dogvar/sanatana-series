@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "id": "sanatana-hero-ghats",
+      "source": "images/sanatana-hero-ghats.webp",
+      "format": "webp",
+      "quality": 84,
+      "effort": 5,
+      "widths": [
+        768,
+        1280
+      ],
+      "source_sha256": "b58769cd9e4514df50c09d0485130948ec95d97f96cab80064a926f4b9886212",
+      "outputs": [
+        {
+          "path": "images/optimized/sanatana-hero-ghats-768.webp",
+          "width": 768,
+          "height": 399,
+          "bytes": 75440,
+          "sha256": "956a9d4e65d0256f414a6f22464ee6491fcfd42d05b536e63def0a45e5c0e4b1"
+        },
+        {
+          "path": "images/optimized/sanatana-hero-ghats-1280.webp",
+          "width": 1280,
+          "height": 665,
+          "bytes": 141342,
+          "sha256": "844f7bcd6d8e76765200567e1c024c1a24c82ae164aa9c7b06d885308527cbc1"
+        }
+      ]
+    }
+  ]
+}

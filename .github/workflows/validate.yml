@@ -15,6 +15,15 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 11.25.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: pnpm
+      - name: Install image tooling
+        run: pnpm install --frozen-lockfile
       - name: Validate local links and image paths in changed HTML
         shell: bash
         run: |
@@ -52,3 +61,15 @@ jobs:
           PY
       - name: Validate bilingual festival guide structure and data links
         run: python3 scripts/validate_festival_guides.py
+      - name: Generate responsive derivatives from the approved manifest
+        run: pnpm images:optimize
+      - name: Check committed image integrity and derivatives
+        run: pnpm images:check
+      - name: Require generated outputs to be committed with the source change
+        shell: bash
+        run: |
+          if [[ -n "$(git status --porcelain -- scripts/image-optimization-manifest.json images/optimized)" ]]; then
+            echo "Image outputs are stale or uncommitted. Run pnpm images:optimize and commit the reviewed derivatives."
+            git status --short -- scripts/image-optimization-manifest.json images/optimized
+            exit 1
+          fi
