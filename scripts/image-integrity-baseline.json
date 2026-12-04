@@ -1,0 +1,14 @@
+{
+  "images/utpanna-mura-encounter.jpg": {
+    "sha256": "75c195b79fc46890f3d76d9f5d38509ef796abae0ee48f99eac0692f67184bca",
+    "reason": "Known incomplete image; awaiting Claude Code replacement artwork per editorial coordination."
+  },
+  "images/utpanna-battle.jpg": {
+    "sha256": "81b3743206bff188426c4fc3a353ea36de88a7bc87241a31491ce198aade5780",
+    "reason": "Known incomplete image; awaiting Claude Code replacement artwork per editorial coordination."
+  },
+  "images/gita-vishvarupa.jpg": {
+    "sha256": "b8094ba23a7d908efc765bdf24b2a62a9a30eab0f72a0428bda8c64275b7a20a",
+    "reason": "Known incomplete image; awaiting Claude Code replacement artwork per editorial coordination."
+  }
+}

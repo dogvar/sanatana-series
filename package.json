@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "images:audit": "python3 scripts/audit_images.py",
+    "images:optimize": "node scripts/optimize_images.mjs",
+    "images:check": "python3 scripts/check_image_integrity.py && node scripts/optimize_images.mjs --check",
+    "performance:test": "pnpm dlx lighthouse@13.6.0"
+  },
+  "devDependencies": {
+    "@img/sharp-wasm32": "0.35.6",
+    "sharp": "0.35.6"
+  }
+}
